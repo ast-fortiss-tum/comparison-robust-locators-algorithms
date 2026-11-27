@@ -4,7 +4,7 @@ Wayback,EAGL,Locator generator (learned),main,12266,6330,752,5184,51.6,57.7,89.4
 Wayback,IDXPath,Locator generator,appendix,12266,5123,766,6377,41.8,48.0,87.0,
 Wayback,LegacyCombined,Similarity (relocator),appendix,12266,11332,934,0,92.4,100.0,92.4,
 Wayback,LegacySimilo,Similarity (relocator),main,12266,11337,929,0,92.4,100.0,92.4,
-Wayback,Montoto,Locator generator,main,12266,3357,77,8832,27.4,28.0,97.8,
+Wayback,Montoto,Locator generator,main,12266,6608,14,5644,53.9,54.0,99.8,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 Wayback,MultiLocator,Multi-locator (voting),main,12266,8026,428,3812,65.4,68.9,94.9,
 Wayback,MultiLocator+VISTA,Multi-locator (voting),main,12266,8477,1415,2374,69.1,80.6,85.7,
 Wayback,MultiLocator+VISTA+repair,Multi-locator (voting),main,12266,8860,1642,1764,72.2,85.6,84.4,
@@ -24,7 +24,7 @@ Slickgrid,EAGL,Locator generator (learned),main,8276,4625,467,3184,55.9,61.5,90.
 Slickgrid,IDXPath,Locator generator,appendix,8276,3444,406,4426,41.6,46.5,89.5,
 Slickgrid,LegacyCombined,Similarity (relocator),appendix,8276,8181,95,0,98.9,100.0,98.9,
 Slickgrid,LegacySimilo,Similarity (relocator),main,8276,8181,95,0,98.9,100.0,98.9,
-Slickgrid,Montoto,Locator generator,main,8276,728,0,7548,8.8,8.8,100.0,
+Slickgrid,Montoto,Locator generator,main,8276,1612,0,6664,19.5,19.5,100.0,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 Slickgrid,MultiLocator,Multi-locator (voting),main,8276,6518,466,1292,78.8,84.4,93.3,
 Slickgrid,MultiLocator+VISTA,Multi-locator (voting),main,8276,6927,559,790,83.7,90.5,92.5,
 Slickgrid,MultiLocator+VISTA+repair,Multi-locator (voting),main,8276,7281,543,452,88.0,94.5,93.1,
@@ -46,7 +46,7 @@ Excalidraw,EAGL,Locator generator (learned),main,529,517,2,10,97.7,98.1,99.6,
 Excalidraw,IDXPath,Locator generator,appendix,529,81,2,446,15.3,15.7,97.6,
 Excalidraw,LegacyCombined,Similarity (relocator),appendix,529,402,127,0,76.0,100.0,76.0,
 Excalidraw,LegacySimilo,Similarity (relocator),main,529,402,127,0,76.0,100.0,76.0,
-Excalidraw,Montoto,Locator generator,main,529,67,0,462,12.7,12.7,100.0,
+Excalidraw,Montoto,Locator generator,main,529,311,0,218,58.8,58.8,100.0,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 Excalidraw,MultiLocator,Multi-locator (voting),main,529,526,2,1,99.4,99.8,99.6,
 Excalidraw,MultiLocator+VISTA,Multi-locator (voting),main,529,527,2,0,99.6,100.0,99.6,
 Excalidraw,MultiLocator+VISTA+repair,Multi-locator (voting),main,529,520,9,0,98.3,100.0,98.3,
@@ -67,7 +67,7 @@ AddressBook,COLOR,Similarity (relocator),appendix,1958,1926,32,0,98.4,100.0,98.4
 AddressBook,EAGL,Locator generator (learned),main,1958,1877,12,69,95.9,96.5,99.4,
 AddressBook,LegacyCombined,Similarity (relocator),appendix,1958,1933,25,0,98.7,100.0,98.7,
 AddressBook,LegacySimilo,Similarity (relocator),main,1958,1933,25,0,98.7,100.0,98.7,
-AddressBook,Montoto,Locator generator,main,1958,1793,4,161,91.6,91.8,99.8,
+AddressBook,Montoto,Locator generator,main,1958,1861,5,92,95.0,95.3,99.7,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 AddressBook,MultiLocator,Multi-locator (voting),main,1958,1927,18,13,98.4,99.3,99.1,
 AddressBook,MultiLocator+VISTA,Multi-locator (voting),main,1958,1933,25,0,98.7,100.0,98.7,
 AddressBook,MultiLocator+VISTA+repair,Multi-locator (voting),main,1958,1933,25,0,98.7,100.0,98.7,
@@ -93,7 +93,7 @@ BEWT,COLOR,Similarity (relocator),appendix,337,202,135,0,59.9,100.0,59.9,Kirinuk
 BEWT,VISTA,Visual,main,337,84,,,24.9,,,accuracy only (no per-pair dump)
 BEWT,absXPath,Locator generator,main,337,32,,,9.5,,,accuracy only (no per-pair dump)
 BEWT,IDXPath,Locator generator,appendix,337,72,,,21.4,,,accuracy only (no per-pair dump)
-BEWT,Montoto,Locator generator,main,337,66,,,19.6,,,accuracy only (no per-pair dump)
+BEWT,Montoto,Locator generator,main,337,152,5,180,45.1,46.6,96.8,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 BEWT,SeleniumIDE,Locator generator,main,337,144,5,188,42.7,44.2,96.6,
 BEWT,RobulaPlus,Locator generator,main,337,175,13,149,51.9,55.8,93.1,
 BEWT,EAGL,Locator generator (learned),main,337,125,8,204,37.1,39.5,94.0,
@@ -111,7 +111,7 @@ ReproBreak,COLOR,Similarity (relocator),appendix,350,181,169,0,51.7,100.0,51.7,K
 ReproBreak,IDXPath,Locator generator,appendix,350,181,,,51.71,,,accuracy only (no per-pair dump)
 ReproBreak,LegacyCombined,Similarity (relocator),appendix,350,181,,,51.71,,,accuracy only (no per-pair dump)
 ReproBreak,LegacySimilo,Similarity (relocator),main,350,181,169,0,51.71,100.0,51.71,Similo always answers: wrong = pairs minus right
-ReproBreak,Montoto,Locator generator,main,350,78,,,22.29,,,accuracy only (no per-pair dump)
+ReproBreak,Montoto,Locator generator,main,350,106,92,152,30.3,56.6,53.5,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 ReproBreak,MultiLocator+VISTA,Multi-locator (voting),main,350,181,165,4,51.7,98.9,52.3,
 ReproBreak,MultiLocator,Multi-locator (voting),main,350,181,163,6,51.7,98.3,52.6,
 ReproBreak,OptimizedCombined,Similarity (relocator),appendix,350,180,,,51.43,,,accuracy only (no per-pair dump)
@@ -138,7 +138,7 @@ ReproBreak,MultiLocator+repair,Multi-locator (voting),main,350,181,163,6,51.7,98
 Dolibarr,absXPath,Locator generator,main,4916,1811,128,2977,36.8,39.4,93.4,
 Dolibarr,SeleniumIDE,Locator generator,main,4916,3434,96,1386,69.9,71.8,97.3,
 Dolibarr,RobulaPlus,Locator generator,main,4916,4127,318,471,84.0,90.4,92.8,
-Dolibarr,Montoto,Locator generator,main,4916,2739,49,2128,55.7,56.7,98.2,
+Dolibarr,Montoto,Locator generator,main,4916,3936,144,836,80.1,83.0,96.5,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 Dolibarr,SIDEREAL,Locator generator (learned),main,4916,3396,80,1440,69.1,70.7,97.7,
 Dolibarr,EAGL,Locator generator (learned),main,4916,3918,223,775,79.7,84.2,94.6,
 Dolibarr,LegacySimilo,Similarity (relocator),main,4916,4502,414,0,91.6,100.0,91.6,
@@ -160,7 +160,7 @@ Dolibarr,COLOR,Similarity (relocator),appendix,4916,4162,754,0,84.7,100.0,84.7,K
 PHP-Fusion,absXPath,Locator generator,main,1916,522,10,1384,27.2,27.8,98.1,
 PHP-Fusion,SeleniumIDE,Locator generator,main,1916,1403,29,484,73.2,74.7,98.0,
 PHP-Fusion,RobulaPlus,Locator generator,main,1916,1683,49,184,87.8,90.4,97.2,
-PHP-Fusion,Montoto,Locator generator,main,1916,1259,0,657,65.7,65.7,100.0,
+PHP-Fusion,Montoto,Locator generator,main,1916,1522,0,394,79.4,79.4,100.0,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
 PHP-Fusion,SIDEREAL,Locator generator (learned),main,1916,1473,9,434,76.9,77.3,99.4,
 PHP-Fusion,EAGL,Locator generator (learned),main,1916,1516,11,389,79.1,79.7,99.3,
 PHP-Fusion,LegacySimilo,Similarity (relocator),main,1916,1775,141,0,92.6,100.0,92.6,

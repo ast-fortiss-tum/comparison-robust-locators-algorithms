@@ -20,7 +20,7 @@ final case class Montoto() extends Locator {
     val doc     = Load.getJDOMDocumentFromURL(element.url.getOrElse(""))
     val source  = Load.getJDOMElementsByXPath(element.xpath.idxpath, doc).head
     val startTime = System.nanoTime()
-    val xpath   = XPathGeneratorUtil.getMontotoXPath(source, doc)
+    val xpath   = XPathGeneratorUtil.getMontotoXPathBottomUp(source, doc)
     val endTime = System.nanoTime()
     val durationMs = (endTime - startTime) / 1_000_000.0
     logTiming(getDateAndSiteFromArchiveUrl(element.url.getOrElse("")).map(_._2), "Montoto", element.xpath.chrome, durationMs)

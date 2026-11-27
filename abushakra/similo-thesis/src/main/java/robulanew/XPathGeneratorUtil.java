@@ -99,6 +99,61 @@ public class XPathGeneratorUtil {
         return "//" + tag + "[" + index + "]";
     }
 
+    /**
+     * Montoto et al., "Automated browsing in AJAX websites", Data & Knowledge Engineering 70(3), 2011, Sec. 3.2.1, Fig. 4 (algorithm for identifying target elements).
+     * Iterates from the target n to the root. At each node ni: if ni is a leaf with non-empty text, the expression //T[text()=t] + X is tried; if ni is not a leaf,
+     * //T + X is tried (a leaf with empty text is not tried bare). Then the attributes of ni are conjuncted one by one in DOM order (together with text() for a leaf):
+     * T[a1], T[a1 and a2], ... until the expression uniquely identifies n. If it does not, all the conditions of ni stay in the expression (X = /T[E] + X) and the parent
+     * is considered. If the root is reached without uniqueness, the relative position j of n among the nodes matching X is appended: (X)[j].
+     * Departures from the paper: the session-id removal of Sec. 3.2.2 is not applied (XPath 1.0 engine without matches(); the pages are static snapshots), the attribute
+     * loop runs to k = m (the pseudo-code's k < m would never test the full attribute set), and an empty text is not added as text()="" (it could never match).
+     */
+    public static String getMontotoXPathBottomUp(Element element, Document document) {
+        if (element == null) return "";
+        String x = "";                       // X: "/" + step for each level, from the current node down to the target
+        Element ni = element;
+        while (ni != null) {
+            String tag = ni.getName();
+            boolean leaf = ni.getChildren().isEmpty();
+            String text = leaf ? ni.getText() : "";
+            boolean hasText = leaf && !text.trim().isEmpty();
+            String textPred = hasText ? "text()=" + quoteXPathLiteral(text) : null;
+            if (leaf) {
+                if (hasText && uniquelyIdentifies("//" + tag + "[" + textPred + "]" + x, element, document)) return "//" + tag + "[" + textPred + "]" + x;
+            } else {
+                if (uniquelyIdentifies("//" + tag + x, element, document)) return "//" + tag + x;
+            }
+            List<String> conds = new ArrayList<>();
+            for (Attribute attr : ni.getAttributes()) {
+                conds.add("@" + attr.getName() + "=" + quoteXPathLiteral(attr.getValue()));
+                List<String> e = new ArrayList<>(conds);
+                if (hasText) e.add(textPred);
+                String expr = "//" + tag + "[" + String.join(" and ", e) + "]" + x;
+                if (uniquelyIdentifies(expr, element, document)) return expr;
+            }
+            List<String> e = new ArrayList<>(conds);
+            if (hasText) e.add(textPred);
+            x = "/" + tag + (e.isEmpty() ? "" : "[" + String.join(" and ", e) + "]") + x;   // all the conditions of ni stay in the expression
+            ni = ni.getParentElement();
+        }
+        // root reached without a unique expression: relative position of n among the nodes matching X
+        try {
+            List<Element> found = XPathFactory.instance().compile("/" + x, Filters.element()).evaluate(document);
+            int j = found.indexOf(element) + 1;
+            if (j > 0) return "(/" + x + ")[" + j + "]";
+        } catch (RuntimeException ex) { /* fall through */ }
+        return XPathHelper.getAbsolutePath(element).toString();
+    }
+
+    private static boolean uniquelyIdentifies(String xpath, Element target, Document document) {
+        try {
+            List<Element> found = XPathFactory.instance().compile(xpath, Filters.element()).evaluate(document);
+            return found.size() == 1 && found.get(0) == target;
+        } catch (RuntimeException ex) {
+            return false;
+        }
+    }
+
     public static String getMontotoXPath(Element element, Document document) {
         if (element == null) return "";
 
