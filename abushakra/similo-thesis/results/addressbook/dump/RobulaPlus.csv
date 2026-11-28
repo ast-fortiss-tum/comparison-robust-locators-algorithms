@@ -1349,7 +1349,7 @@ RobulaPlus,abk_addressbook_6084,2001-01-02,/html/body/div/div[4]/form/select,UNC
 RobulaPlus,abk_addressbook_6091,2001-01-02,/html/body/div/div[4]/form[2]/div[1]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,abk_addressbook_61,2001-01-02,/html/body/table/tbody/tr[2]/td[3]/form/table/tbody/tr[11]/td[2]/select[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,abk_addressbook_6110,2001-01-02,/html/body/div/div[4]/form/textarea[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
-RobulaPlus,abk_addressbook_612,2001-01-02,/html/body/table/tbody/tr[2]/td[2]/table/tbody/tr[19]/td/a[1]/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,abk_addressbook_612,2001-01-02,/html/body/table/tbody/tr[2]/td[2]/table/tbody/tr[19]/td/a[1]/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,abk_addressbook_6141,2001-01-02,/html/body/div/div[3]/ul/li[1]/a,UNCHANGED,MINOR_CHANGE,abstain,0.0,false
 RobulaPlus,abk_addressbook_6143,2001-01-02,/html/body/div/div[4]/form[2]/table/tbody/tr[2]/td[7]/a/img,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,abk_addressbook_6151,2001-01-02,/html/body/div/div[3]/ul/li[1]/a,UNCHANGED,MINOR_CHANGE,abstain,0.0,false

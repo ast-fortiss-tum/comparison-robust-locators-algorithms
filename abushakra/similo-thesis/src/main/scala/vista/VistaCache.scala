@@ -9,7 +9,7 @@ object VistaCache {
   private val ReadOnly: Boolean =
     java.lang.Boolean.getBoolean("vista.cache.readOnly")
 
-  private val cacheFile = Paths.get("cache/vista_cache.json")
+  private val cacheFile = Paths.get("cache/vista2_cache.json")
 
   /** Keys are "screenshot|template" file paths; they are stored relative to the project ("sites/...") so that the
     * cache works on any machine. Absolute keys (older caches) are normalized when loaded. */

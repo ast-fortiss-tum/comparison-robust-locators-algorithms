@@ -26,9 +26,10 @@ case class VonSimilo(
       val overlap = getOverlap(element, elements)
       if overlap.size > maxOverlap then (0.0, element)
       else
-        val scores = combinations(state.overlap, overlap).map: (target, candidate) =>
-          comparisons.map(_.score(target, candidate)).sum
-        (scores.max, element)
+        val pairs = combinations(state.overlap, overlap)
+        // per attribute the best value over all combinations of the merged nodes (VON Similo, Sec. III-B), then the sum over the attributes
+        val score = comparisons.map(c => pairs.map((t, cand) => c.score(t, cand)).max).sum
+        (score, element)
     val endTime = System.nanoTime()
     val durationMs = (endTime - state.startTime) / 1_000_000.0
     VonSimilo.logTiming(None, "VonSimilo", "", durationMs)

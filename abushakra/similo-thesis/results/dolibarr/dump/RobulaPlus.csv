@@ -22,7 +22,7 @@ RobulaPlus,dol_dolibarr_1015,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_1016,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1017,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1018,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_1019,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_1019,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_102,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table[4]/tbody/tr[4]/td[2]/select,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1020,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1021,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,UNCHANGED,MAJOR_CHANGE,right,1.0,true
@@ -217,7 +217,7 @@ RobulaPlus,dol_dolibarr_1191,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_1192,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1193,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1194,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_1195,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_1195,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1196,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_1197,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1198,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
@@ -413,7 +413,7 @@ RobulaPlus,dol_dolibarr_1368,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_1369,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_137,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1370,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_1371,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_1371,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1372,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_1373,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1374,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
@@ -608,7 +608,7 @@ RobulaPlus,dol_dolibarr_1543,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_1544,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1545,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1546,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_1547,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_1547,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1548,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_1549,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_155,2001-01-02,/html/body/table/tbody/tr/td[2]/div/table[2]/tbody/tr[2]/td[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -804,7 +804,7 @@ RobulaPlus,dol_dolibarr_172,2001-01-02,/html/body/table/tbody/tr/td[2]/div/table
 RobulaPlus,dol_dolibarr_1720,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1721,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1722,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_1723,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_1723,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1724,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_1725,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1726,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -998,7 +998,7 @@ RobulaPlus,dol_dolibarr_1895,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_1896,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1897,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1898,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_1899,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_1899,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_19,2001-01-02,/html/body/form/table[2]/tbody/tr[3]/td[2]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_190,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table[1]/tbody/tr[13]/td[2]/select,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_1900,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
@@ -1195,7 +1195,7 @@ RobulaPlus,dol_dolibarr_2071,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_2072,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2073,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2074,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2075,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_2075,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2076,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_2077,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2078,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1391,7 +1391,7 @@ RobulaPlus,dol_dolibarr_2248,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_2249,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_225,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[9]/td[4]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2250,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2251,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_2251,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2252,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_2253,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2254,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1572,7 +1572,7 @@ RobulaPlus,dol_dolibarr_2410,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_2411,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[1]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2412,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2413,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
-RobulaPlus,dol_dolibarr_2414,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,dol_dolibarr_2414,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2415,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2416,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2417,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1584,9 +1584,9 @@ RobulaPlus,dol_dolibarr_2421,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_2422,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2423,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2424,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2425,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,dol_dolibarr_2425,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2426,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2427,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_2427,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2428,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_2429,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_243,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[3]/td[1]/a[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1765,7 +1765,7 @@ RobulaPlus,dol_dolibarr_2585,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_2586,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[1]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2587,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2588,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
-RobulaPlus,dol_dolibarr_2589,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,dol_dolibarr_2589,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_259,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2590,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2591,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1779,9 +1779,9 @@ RobulaPlus,dol_dolibarr_2598,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_2599,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_26,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[3]/a,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_260,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[4]/td[1]/a[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2600,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,dol_dolibarr_2600,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2601,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2602,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_2602,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2603,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_2604,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2605,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1960,7 +1960,7 @@ RobulaPlus,dol_dolibarr_2760,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_2761,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[1]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2762,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2763,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
-RobulaPlus,dol_dolibarr_2764,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,dol_dolibarr_2764,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2765,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2766,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2767,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1972,9 +1972,9 @@ RobulaPlus,dol_dolibarr_2771,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_2772,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2773,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2774,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2775,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,dol_dolibarr_2775,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_2776,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2777,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,dol_dolibarr_2777,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2778,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_2779,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_278,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div/a,UNCHANGED,MAJOR_CHANGE,right,1.0,true
@@ -2170,7 +2170,7 @@ RobulaPlus,dol_dolibarr_295,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/
 RobulaPlus,dol_dolibarr_2950,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2951,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2952,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_2953,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_2953,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2954,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_2955,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_2956,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -2356,7 +2356,7 @@ RobulaPlus,dol_dolibarr_3116,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_3117,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3118,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3119,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_312,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_312,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3120,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_3121,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[14]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3122,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[22]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -2366,7 +2366,7 @@ RobulaPlus,dol_dolibarr_3125,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_3126,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3127,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3128,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_3129,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_3129,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_313,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3130,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_3131,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -2562,7 +2562,7 @@ RobulaPlus,dol_dolibarr_3301,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_3302,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3303,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3304,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_3305,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_3305,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3306,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_3307,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3308,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -2757,7 +2757,7 @@ RobulaPlus,dol_dolibarr_3478,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_3479,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_348,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[3]/td[1]/a[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3480,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_3481,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_3481,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3482,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_3483,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3484,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -2952,7 +2952,7 @@ RobulaPlus,dol_dolibarr_3653,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_3654,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3655,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3656,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_3657,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_3657,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3658,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_3659,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_366,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table[1]/tbody/tr[4]/td[2]/input,UNCHANGED,MAJOR_CHANGE,right,1.0,true
@@ -3135,7 +3135,7 @@ RobulaPlus,dol_dolibarr_3818,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_3819,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_382,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3820,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_3821,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_3821,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3822,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3823,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3824,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
@@ -3148,7 +3148,7 @@ RobulaPlus,dol_dolibarr_383,2001-01-02,/html/body/div[1]/ul/li[6]/a[2],XPATH_CHA
 RobulaPlus,dol_dolibarr_3830,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3831,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3832,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_3833,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_3833,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3834,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_3835,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3836,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -3329,7 +3329,7 @@ RobulaPlus,dol_dolibarr_3993,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_3994,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_3995,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_3996,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_3997,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_3997,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3998,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_3999,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table[1]/tbody/tr[11]/td[2]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -3344,7 +3344,7 @@ RobulaPlus,dol_dolibarr_4005,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_4006,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4007,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4008,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_4009,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_4009,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_401,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[10]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4010,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_4011,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -3526,7 +3526,7 @@ RobulaPlus,dol_dolibarr_417,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/
 RobulaPlus,dol_dolibarr_4170,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4171,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_4172,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_4173,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_4173,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4174,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4175,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4176,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
@@ -3539,7 +3539,7 @@ RobulaPlus,dol_dolibarr_4181,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_4182,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4183,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4184,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_4185,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_4185,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4186,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_4187,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4188,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -3721,7 +3721,7 @@ RobulaPlus,dol_dolibarr_4345,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_4346,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4347,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_4348,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_4349,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_4349,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_435,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[3]/a[3],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4350,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4351,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
@@ -3735,7 +3735,7 @@ RobulaPlus,dol_dolibarr_4358,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_4359,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_436,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4360,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_4361,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_4361,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4362,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_4363,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4364,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -3917,7 +3917,7 @@ RobulaPlus,dol_dolibarr_4521,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_4522,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4523,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_4524,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_4525,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_4525,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4526,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4527,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4528,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
@@ -3930,7 +3930,7 @@ RobulaPlus,dol_dolibarr_4533,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_4534,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4535,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4536,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_4537,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_4537,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4538,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_4539,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_454,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table[5]/tbody/tr[12]/td[2]/textarea,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -4113,7 +4113,7 @@ RobulaPlus,dol_dolibarr_4699,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_47,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[10]/td[2]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_470,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[2]/td[2]/input,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4700,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_4701,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_4701,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4702,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4703,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4704,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
@@ -4126,7 +4126,7 @@ RobulaPlus,dol_dolibarr_471,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[3
 RobulaPlus,dol_dolibarr_4710,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4711,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4712,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_4713,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_4713,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4714,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_4715,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4716,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -4305,7 +4305,7 @@ RobulaPlus,dol_dolibarr_4871,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_4872,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4873,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_4874,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_4875,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_4875,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4876,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4877,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4878,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
@@ -4321,7 +4321,7 @@ RobulaPlus,dol_dolibarr_4886,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[
 RobulaPlus,dol_dolibarr_4887,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_4888,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_4889,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_489,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_489,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4890,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4891,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form/table/tbody/tr[3]/td[1]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_4892,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[3]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -4494,7 +4494,7 @@ RobulaPlus,dol_dolibarr_5040,2001-01-02,/html/body/table/tbody/tr/td[2]/div/form
 RobulaPlus,dol_dolibarr_5041,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[4],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_5042,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1]/div[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
 RobulaPlus,dol_dolibarr_5043,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,dol_dolibarr_5044,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,dol_dolibarr_5044,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[4]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_5045,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[11]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_5046,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[6]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 RobulaPlus,dol_dolibarr_5047,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[14]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
@@ -4505,7 +4505,7 @@ RobulaPlus,dol_dolibarr_5050,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[
 RobulaPlus,dol_dolibarr_5051,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_5052,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_5053,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_5054,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_5054,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_5055,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_5056,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_5057,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
@@ -4723,7 +4723,7 @@ RobulaPlus,dol_dolibarr_662,2001-01-02,/html/body/table/tbody/tr/td[1]/div/div[1
 RobulaPlus,dol_dolibarr_663,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1]/a[3],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_664,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_665,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_666,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_666,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_667,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_668,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_669,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,UNCHANGED,MAJOR_CHANGE,right,1.0,true
@@ -4919,7 +4919,7 @@ RobulaPlus,dol_dolibarr_839,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[1
 RobulaPlus,dol_dolibarr_84,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_840,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[3]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_841,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,dol_dolibarr_842,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,wrong,1.0,true
+RobulaPlus,dol_dolibarr_842,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[7]/td[5]/a/img,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_843,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2],UNCHANGED,MAJOR_CHANGE,abstain,0.0,true
 RobulaPlus,dol_dolibarr_844,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[2]/button,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,dol_dolibarr_845,2001-01-02,/html/body/table/tbody/tr/td[2]/div/div[2]/table/tbody/tr[5]/td[3]/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true

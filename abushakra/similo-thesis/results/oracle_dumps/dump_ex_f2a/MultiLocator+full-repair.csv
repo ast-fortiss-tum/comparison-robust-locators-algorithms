@@ -128,10 +128,10 @@ MultiLocator+full-repair,ex_library_open,2001-01-02,/html/body/div/div/div[1]/di
 MultiLocator+full-repair,ex_library_open,2001-01-03,/html/body/div/div/div[1]/div/div/section/div/div/div/div[2]/label[6]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_library_open,2001-01-04,/html/body/div/div/div[1]/div/div/section/div/div/div/div[2]/label[6]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_library_open,2001-01-05,/html/body/div/div/div[1]/div/div/section/div/div/div/div[2]/label[6]/input,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_library_open,2001-01-02,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_library_open,2001-01-03,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_library_open,2001-01-04,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_library_open,2001-01-05,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
+MultiLocator+full-repair,ex_library_open,2001-01-02,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],UNCHANGED,MAJOR_CHANGE,wrong,1.0,false
+MultiLocator+full-repair,ex_library_open,2001-01-03,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],UNCHANGED,MINOR_CHANGE,wrong,1.0,false
+MultiLocator+full-repair,ex_library_open,2001-01-04,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],LOCATOR_CHANGED,MINOR_CHANGE,wrong,1.0,false
+MultiLocator+full-repair,ex_library_open,2001-01-05,/html/body/div/div/div[1]/div/div/div[1]/section[1]/div/div/div[1]/button[2],LOCATOR_CHANGED,MINOR_CHANGE,wrong,1.0,false
 MultiLocator+full-repair,ex_library_open,2001-01-02,/html/body/div/div/div[1]/div/div/section/div/div/div/div[2]/label[2]/input,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_library_open,2001-01-03,/html/body/div/div/div[1]/div/div/section/div/div/div/div[2]/label[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_library_open,2001-01-04,/html/body/div/div/div[1]/div/div/section/div/div/div/div[2]/label[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -228,9 +228,9 @@ MultiLocator+full-repair,ex_main_menu,2001-01-02,/html/body/div/div/div/div[1]/d
 MultiLocator+full-repair,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_main_menu,2001-01-05,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[1],UNCHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_main_menu,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[7],LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[7],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+full-repair,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[7],UNCHANGED,MINOR_CHANGE,right,1.0,true
+MultiLocator+full-repair,ex_main_menu,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[7],LOCATOR_CHANGED,MINOR_CHANGE,wrong,1.0,false
+MultiLocator+full-repair,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[7],UNCHANGED,MINOR_CHANGE,wrong,1.0,false
+MultiLocator+full-repair,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[7],UNCHANGED,MINOR_CHANGE,wrong,1.0,false
 MultiLocator+full-repair,ex_main_menu,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/section/div/div[2]/div/div/div[2]/label[6]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/section/div/div[2]/div/div/div[2]/label[6]/input,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+full-repair,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/section/div/div[2]/div/div/div[2]/label[6]/input,UNCHANGED,MAJOR_CHANGE,right,1.0,true

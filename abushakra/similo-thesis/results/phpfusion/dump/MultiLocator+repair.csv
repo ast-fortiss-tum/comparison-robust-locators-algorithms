@@ -144,7 +144,7 @@ MultiLocator+repair,pf_phpfusion_1125,2001-01-02,/html/body/table[3]/tbody/tr/td
 MultiLocator+repair,pf_phpfusion_1126,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td[2]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1127,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1128,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr/td/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_1129,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,pf_phpfusion_1129,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_113,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[8]/tbody/tr[1]/td[2]/form/table/tbody/tr[1]/td/textarea,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1130,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_1131,2001-01-02,/html/body/table[3]/tbody/tr/td[3]/table[2]/tbody/tr[1]/td[2]/div/form/input[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -469,7 +469,7 @@ MultiLocator+repair,pf_phpfusion_1419,2001-01-02,/html/body/table[3]/tbody/tr/td
 MultiLocator+repair,pf_phpfusion_142,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[16]/td[2]/input[8],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1420,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[16]/td[2]/textarea,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1421,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[17]/td/div/input[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_1423,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table[1]/tbody/tr[3]/td[3]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,pf_phpfusion_1423,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table[1]/tbody/tr[3]/td[3]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1424,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table[1]/tbody/tr[2]/td[3]/a[3],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1425,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/table/tbody/tr[3]/td[1]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_1426,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/center/input[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -558,7 +558,7 @@ MultiLocator+repair,pf_phpfusion_1500,2001-01-02,/html/body/table[3]/tbody/tr/td
 MultiLocator+repair,pf_phpfusion_1501,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/span[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1502,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/textarea,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1503,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_1504,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/span[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+MultiLocator+repair,pf_phpfusion_1504,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/span[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_1505,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/textarea,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1506,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1507,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[3]/td/span[3]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -974,7 +974,7 @@ MultiLocator+repair,pf_phpfusion_189,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_1890,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/table/tbody/tr[1]/td[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_1891,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/span[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1892,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/textarea,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_1893,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/span[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+MultiLocator+repair,pf_phpfusion_1893,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/span[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_1894,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/textarea,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1895,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[3]/td/span[3]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_1896,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/form/div/select,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
@@ -1197,7 +1197,7 @@ MultiLocator+repair,pf_phpfusion_348,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_349,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table[1]/tbody/tr[3]/td[3]/a[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_35,2001-01-02,/html/body/table[2]/tbody/tr/td/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_350,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table[1]/tbody/tr[2]/td[3]/a[3],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_351,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/table/tbody/tr[3]/td[1]/a,LOCATOR_CHANGED,MINOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,pf_phpfusion_351,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/table/tbody/tr[3]/td[1]/a,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_352,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/center/input[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_353,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/center/select,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_354,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/center/input[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -1241,7 +1241,7 @@ MultiLocator+repair,pf_phpfusion_388,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_389,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/form/center/input[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_39,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td[1]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_390,2001-01-02,/html/body/table[3]/tbody/tr/td[1]/table[2]/tbody/tr[1]/td[2]/a[4],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_391,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/table/tbody/tr[3]/td[1]/a,LOCATOR_CHANGED,MINOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,pf_phpfusion_391,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/table/tbody/tr[3]/td[1]/a,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_392,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/form/table/tbody/tr[1]/td[2]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_393,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td[2]/textarea,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_394,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td[2]/textarea,UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -1284,7 +1284,7 @@ MultiLocator+repair,pf_phpfusion_426,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_427,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/span[3]/a[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_428,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/textarea,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_429,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_43,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,pf_phpfusion_43,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_430,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/span[3]/a[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_431,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/textarea,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_432,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -1437,7 +1437,7 @@ MultiLocator+repair,pf_phpfusion_564,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_565,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td[2]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_566,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_567,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr/td/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_568,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,pf_phpfusion_568,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_569,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[1]/td/table/tbody/tr[3]/td/span/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_57,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/table/tbody/tr[8]/td/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_570,2001-01-02,/html/body/table[3]/tbody/tr/td[3]/table[2]/tbody/tr[1]/td[2]/div/form/input[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -1589,7 +1589,7 @@ MultiLocator+repair,pf_phpfusion_700,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_701,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[1]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_702,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_703,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[5]/td/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_704,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+MultiLocator+repair,pf_phpfusion_704,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[5]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td[3]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_705,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[1]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_706,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_707,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[5]/td/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
@@ -1741,7 +1741,7 @@ MultiLocator+repair,pf_phpfusion_838,2001-01-02,/html/body/table[3]/tbody/tr/td[
 MultiLocator+repair,pf_phpfusion_839,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[6]/td/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_84,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[3]/td[2]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_840,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[11]/tbody/tr[1]/td[2]/table/tbody/tr[3]/td[5]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+repair,pf_phpfusion_841,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[11]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td[4]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+MultiLocator+repair,pf_phpfusion_841,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[11]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td[4]/a[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+repair,pf_phpfusion_842,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[1]/td[1]/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_843,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[2]/tbody/tr[1]/td[2]/form/table/tbody/tr[2]/td/input,LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,pf_phpfusion_844,2001-01-02,/html/body/table[3]/tbody/tr/td[2]/table[11]/tbody/tr[1]/td[2]/table/tbody/tr[2]/td[4]/a[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true

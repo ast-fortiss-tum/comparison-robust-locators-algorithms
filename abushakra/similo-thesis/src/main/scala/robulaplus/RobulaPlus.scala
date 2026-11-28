@@ -38,8 +38,10 @@ case class RobulaPlus() extends Locator:
         val startTime = System.nanoTime()
         // If the element cannot be resolved in the (regenerated) DOM, no locator is generated: an XPath that selects
         // nothing, so locate() scores every candidate 0 (same treatment as EAGL's failed generations).
-        val firstXPath: String = Try(buildRobulaPlusXPath(document, element.xpath.idxpath, element.url.getOrElse("")).head)
-          .getOrElse("/no-locator-generated")
+        val firstXPath: String = Try(buildRobulaPlusXPath(document, element.xpath.idxpath, element.url.getOrElse(""))) match
+          case scala.util.Success(l) if l.nonEmpty => l.head
+          case scala.util.Success(_)               => element.xpath.chrome   // search exhausted: the absolute XPath, as in the paper
+          case scala.util.Failure(_)               => "/no-locator-generated"
         val endTime = System.nanoTime()
         val durationMs = (endTime - startTime) / 1_000_000.0
         logTiming(getDateAndSiteFromArchiveUrl(element.url.getOrElse("")).map(_._2), "RobulaPlus", element.xpath.chrome, durationMs)

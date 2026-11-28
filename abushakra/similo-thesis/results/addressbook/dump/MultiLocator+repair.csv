@@ -1349,7 +1349,7 @@ MultiLocator+repair,abk_addressbook_6084,2001-01-02,/html/body/div/div[4]/form/s
 MultiLocator+repair,abk_addressbook_6091,2001-01-02,/html/body/div/div[4]/form[2]/div[1]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_61,2001-01-02,/html/body/table/tbody/tr[2]/td[3]/form/table/tbody/tr[11]/td[2]/select[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_6110,2001-01-02,/html/body/div/div[4]/form/textarea[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,abk_addressbook_612,2001-01-02,/html/body/table/tbody/tr[2]/td[2]/table/tbody/tr[19]/td/a[1]/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,abk_addressbook_612,2001-01-02,/html/body/table/tbody/tr[2]/td[2]/table/tbody/tr[19]/td/a[1]/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 MultiLocator+repair,abk_addressbook_6141,2001-01-02,/html/body/div/div[3]/ul/li[1]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_6143,2001-01-02,/html/body/div/div[4]/form[2]/table/tbody/tr[2]/td[7]/a/img,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_6151,2001-01-02,/html/body/div/div[3]/ul/li[1]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -1675,7 +1675,7 @@ MultiLocator+repair,abk_addressbook_834,2001-01-02,/html/body/table/tbody/tr[1]/
 MultiLocator+repair,abk_addressbook_835,2001-01-02,/html/body/table/tbody/tr[1]/td/table/tbody/tr/td[2]/a[2]/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 MultiLocator+repair,abk_addressbook_8352,2001-01-02,/html/body/div/div[4]/form/select[1],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_8359,2001-01-02,/html/body/div/div[3]/ul/li[2]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,abk_addressbook_836,2001-01-02,/html/body/table/tbody/tr[1]/td/table/tbody/tr/td[2]/a[1]/img,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+repair,abk_addressbook_836,2001-01-02,/html/body/table/tbody/tr[1]/td/table/tbody/tr/td[2]/a[1]/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_837,2001-01-02,/html/body/table/tbody/tr[1]/td/table/tbody/tr/td[2]/a[11]/img,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 MultiLocator+repair,abk_addressbook_8370,2001-01-02,/html/body/div/div[4]/form/input[12],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_8372,2001-01-02,/html/body/div/div[4]/form/input[13],UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -1880,7 +1880,7 @@ MultiLocator+repair,abk_addressbook_9534,2001-01-02,/html/body/div/div[4]/form/i
 MultiLocator+repair,abk_addressbook_9552,2001-01-02,/html/body/div/div[4]/form/textarea[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_9557,2001-01-02,/html/body/div/div[4]/form/input[14],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_956,2001-01-02,/html/body/table/tbody/tr[2]/td[3]/form/table[2]/tbody/tr/td[1]/input,UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator+repair,abk_addressbook_9563,2001-01-02,/html/body/div/div[4]/form[2]/input[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
+MultiLocator+repair,abk_addressbook_9563,2001-01-02,/html/body/div/div[4]/form[2]/input[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_9572,2001-01-02,/html/body/div/div[4]/form/input[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_9573,2001-01-02,/html/body/div/div[4]/form/textarea[1],UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+repair,abk_addressbook_9574,2001-01-02,/html/body/div/div[4]/form/textarea[2],UNCHANGED,MAJOR_CHANGE,right,1.0,true

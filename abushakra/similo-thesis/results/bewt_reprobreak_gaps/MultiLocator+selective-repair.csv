@@ -2,7 +2,7 @@ algorithm,site,date,element,locator_class,element_class,outcome,top_score,found_
 MultiLocator+selective-repair,bewt_bludit_1,2001-01-02,/html/body/div/div/div/form/div[4]/button,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_10,2001-01-02,/html/body/div[4]/div/div[2]/form/div[1]/div/input,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 MultiLocator+selective-repair,bewt_bludit_11,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[4]/td[1]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+selective-repair,bewt_bludit_12,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[1]/div[3]/button[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_bludit_12,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[1]/div[3]/button[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_13,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[8]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_bludit_14,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[2]/td[1]/a,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
 MultiLocator+selective-repair,bewt_bludit_15,2001-01-02,/html/body/div[4]/div/div[2]/form/div[3]/div/input,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -15,7 +15,7 @@ MultiLocator+selective-repair,bewt_bludit_20,2001-01-02,/html/body/div[4]/div/di
 MultiLocator+selective-repair,bewt_bludit_21,2001-01-02,/html/body/div[4]/div/div[2]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_22,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[2]/td[1]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_23,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-MultiLocator+selective-repair,bewt_bludit_24,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_bludit_24,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_25,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2]/ul/li[2]/div[1]/div/select,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_26,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2]/ul/li[2]/div[1]/div/select,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_27,2001-01-02,/html/body/div/div/div/form/div[4]/button,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -33,9 +33,9 @@ MultiLocator+selective-repair,bewt_bludit_37,2001-01-02,/html/body/div[4]/div/di
 MultiLocator+selective-repair,bewt_bludit_38,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2]/ul/li[7]/h2,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_bludit_39,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2]/ul/li[8]/div[2]/div/input,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_4,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-MultiLocator+selective-repair,bewt_bludit_40,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_bludit_40,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_41,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[4]/td[3]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+selective-repair,bewt_bludit_42,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[1]/div[3]/button[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_bludit_42,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[1]/div[3]/button[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_43,2001-01-02,/html/body/div[4]/div/div[2]/table,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_44,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[1]/td[1]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_45,2001-01-02,/html/body/div[4]/div/div[2]/form/div[2]/div/button[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
@@ -49,7 +49,7 @@ MultiLocator+selective-repair,bewt_bludit_51,2001-01-02,/html/body/section/div/d
 MultiLocator+selective-repair,bewt_bludit_52,2001-01-02,/html/body/div[4]/div/div[2]/form/div[4]/div/input,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_53,2001-01-02,/html/body/div[4]/div/div[2]/form/div[12]/div/button,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_54,2001-01-02,/html/body/div[4]/div/div[2]/form/div[4]/div/input,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+selective-repair,bewt_bludit_55,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_bludit_55,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_bludit_56,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2]/ul/li[7]/h2,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_bludit_57,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2]/ul/li[8]/div[1]/div/select,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_bludit_6,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[7]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
@@ -71,7 +71,7 @@ MultiLocator+selective-repair,bewt_joomla_2,2001-01-02,/html/body/div/div/div/ma
 MultiLocator+selective-repair,bewt_joomla_20,2001-01-02,/html/body/div/div/div/main/div[3]/form/fieldset[1]/div[4]/div[2]/input,XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_joomla_21,2001-01-02,/html/body/div/div/div/main/div[2]/div/div/div/div,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_joomla_22,2001-01-02,/html/body/div/div/div/main/div[3]/form/fieldset[1]/div[3]/div[2]/input[2],XPATH_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+selective-repair,bewt_joomla_23,2001-01-02,/html/body/div/div/div/main/div[3]/form/div/div/button,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+MultiLocator+selective-repair,bewt_joomla_23,2001-01-02,/html/body/div/div/div/main/div[3]/form/div/div/button,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_joomla_24,2001-01-02,/html/body/div/div/nav/div[2]/ul/li[3]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_joomla_25,2001-01-02,/html/body/div/div/div/main/div[3]/form/div/div/button,UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_joomla_26,2001-01-02,/html/body/div/div/nav/div[2]/ul[1]/li[1]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
@@ -99,7 +99,7 @@ MultiLocator+selective-repair,bewt_mantisbt_105,2001-01-02,/html/body/div[2]/tab
 MultiLocator+selective-repair,bewt_mantisbt_106,2001-01-02,/html/body/table[2]/tbody/tr/td[1]/a[10],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_mantisbt_107,2001-01-02,/html/body/table[3]/tbody/tr[7]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_mantisbt_108,2001-01-02,/html/body/form/table/tbody/tr[4]/td[2]/a/img,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+selective-repair,bewt_mantisbt_109,2001-01-02,/html/body/table[3]/tbody/tr[7]/td[4],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_mantisbt_109,2001-01-02,/html/body/table[3]/tbody/tr[7]/td[4],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_mantisbt_11,2001-01-02,/html/body/div[3]/form/table/tbody/tr[8]/td/input,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_mantisbt_110,2001-01-02,/html/body/table[3]/tbody/tr[8]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_mantisbt_111,2001-01-02,/html/body/table[3]/tbody/tr[11]/td[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -212,7 +212,7 @@ MultiLocator+selective-repair,bewt_mantisbt_96,2001-01-02,/html/body/div[5]/tabl
 MultiLocator+selective-repair,bewt_mantisbt_97,2001-01-02,/html/body/div[3]/form/table/tbody/tr[6]/td/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_mantisbt_98,2001-01-02,/html/body/div[5]/table/tbody/tr[3]/td[7]/span[2]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_mantisbt_99,2001-01-02,/html/body/div[2]/span/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-MultiLocator+selective-repair,bewt_prestashop_1,2001-01-02,/html/body/div[1]/div[2]/div[6]/div/form/div/div[2]/div[1]/div/input,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+MultiLocator+selective-repair,bewt_prestashop_1,2001-01-02,/html/body/div[1]/div[2]/div[6]/div/form/div/div[2]/div[1]/div/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,bewt_prestashop_10,2001-01-02,/html/body/div[1]/div[2]/div[6]/div/form/div/div[2]/div[10]/div/input,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,true
 MultiLocator+selective-repair,bewt_prestashop_100,2001-01-02,/html/body/div[1]/div[2]/div[6]/div/form/div/div[2]/div[2]/div/input,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,bewt_prestashop_101,2001-01-02,/html/body/div[1]/div[2]/div[6]/div/form/div/div[2]/div[4]/div/div/input,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
@@ -661,7 +661,7 @@ MultiLocator+selective-repair,rb_openmct_3558,2001-01-02,/html/body/div[2]/div/d
 MultiLocator+selective-repair,rb_openmct_3559,2001-01-02,/html/body/div/div/div[4]/div[2]/div[2]/div[1]/div[2]/div[3]/button,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,rb_playwright_5407,2001-01-02,/html/body/div/div/div[3]/div[2]/div[1]/div/div[2]/div/div/div[2]/div/div[2]/div,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,rb_playwright_5410,2001-01-02,/html/body/div/div/div[2]/div[2]/div[1]/div/div[2]/div/div/div[2]/div/div[2]/div/div[1],LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
-MultiLocator+selective-repair,rb_playwright_5611,2001-01-02,/html/body/div[1]/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[2]/div/div[2]/div/div,LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
+MultiLocator+selective-repair,rb_playwright_5611,2001-01-02,/html/body/div[1]/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[2]/div/div[2]/div/div,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator+selective-repair,rb_playwright_5615,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[2]/div/div/div[2]/div[2]/span,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,rb_playwright_5616,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div[2]/div/div[2]/a,UNCHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator+selective-repair,rb_playwright_5617,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[2]/div/div/div[2]/div[2]/span,UNCHANGED,MAJOR_CHANGE,right,1.0,true

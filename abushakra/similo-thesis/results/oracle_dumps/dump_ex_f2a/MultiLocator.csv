@@ -204,9 +204,9 @@ MultiLocator,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/di
 MultiLocator,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[6],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator,ex_main_menu,2001-01-05,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[6],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 MultiLocator,ex_main_menu,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],UNCHANGED,MINOR_CHANGE,right,1.0,true
-MultiLocator,ex_main_menu,2001-01-05,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],UNCHANGED,MAJOR_CHANGE,right,1.0,true
+MultiLocator,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],UNCHANGED,MINOR_CHANGE,abstain,0.0,false
+MultiLocator,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],UNCHANGED,MINOR_CHANGE,abstain,0.0,false
+MultiLocator,ex_main_menu,2001-01-05,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2]/div/button[4],UNCHANGED,MAJOR_CHANGE,abstain,0.0,false
 MultiLocator,ex_main_menu,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2],LOCATOR_CHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator,ex_main_menu,2001-01-03,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2],UNCHANGED,MINOR_CHANGE,right,1.0,true
 MultiLocator,ex_main_menu,2001-01-04,/html/body/div/div/div/div[1]/div/div[2]/div[1]/div/div[2],UNCHANGED,MINOR_CHANGE,right,1.0,true

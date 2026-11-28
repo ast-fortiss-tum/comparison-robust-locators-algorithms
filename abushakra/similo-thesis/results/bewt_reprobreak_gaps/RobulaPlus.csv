@@ -35,7 +35,7 @@ RobulaPlus,bewt_bludit_39,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[2
 RobulaPlus,bewt_bludit_4,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[4]/a,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 RobulaPlus,bewt_bludit_40,2001-01-02,/html/body/div[4]/div/div[1]/ul/li[6]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_bludit_41,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[4]/td[3]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,bewt_bludit_42,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[1]/div[3]/button[1],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,bewt_bludit_42,2001-01-02,/html/body/div[4]/div/div[2]/form/div/div[1]/div[3]/button[1],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_bludit_43,2001-01-02,/html/body/div[4]/div/div[2]/table,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_bludit_44,2001-01-02,/html/body/div[4]/div/div[2]/table/tbody/tr[1]/td[1]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_bludit_45,2001-01-02,/html/body/div[4]/div/div[2]/form/div[2]/div/button[2],LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
@@ -93,11 +93,6 @@ RobulaPlus,bewt_joomla_6,2001-01-02,/html/body/div/div/div/main/div[2]/div/div,L
 RobulaPlus,bewt_joomla_7,2001-01-02,/html/body/div/div/div/main/div[3]/form/div/div[1]/button,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_joomla_8,2001-01-02,/html/body/div/div/nav/div[2]/ul[2]/li[1]/a,UNCHANGED,MINOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_joomla_9,2001-01-02,/html/body/div/div/div/main/div[3]/form/div/div[1]/button,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,bewt_mantisbt_1,2001-01-02,/html/body/table[2]/tbody/tr/td[1]/a[10],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,bewt_mantisbt_10,2001-01-02,/html/body/table[3]/tbody/tr[1]/td[1]/form/input[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
-RobulaPlus,bewt_mantisbt_100,2001-01-02,/html/body/div[5]/table/tbody/tr[3]/td[7]/span[2]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,bewt_mantisbt_101,2001-01-02,/html/body/div[3]/form/table/tbody/tr[2]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
-RobulaPlus,bewt_mantisbt_102,2001-01-02,/html/body/div[3]/form/table/tbody/tr[4]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
 RobulaPlus,bewt_mantisbt_103,2001-01-02,/html/body/div[6]/a[1]/table/tbody/tr[3]/td[3]/form[1]/input[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 RobulaPlus,bewt_mantisbt_104,2001-01-02,/html/body/table[2]/tbody/tr/td[1]/a[10],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
 RobulaPlus,bewt_mantisbt_105,2001-01-02,/html/body/div[2]/table/tbody/tr[2]/td/p,LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
@@ -686,3 +681,8 @@ RobulaPlus,rb_playwright_5636,2001-01-02,/html/body/div/div/div/div[1]/div/div[2
 RobulaPlus,rb_playwright_5637,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[2]/div/div,UNCHANGED,MAJOR_CHANGE,abstain,0.0,false
 RobulaPlus,rb_playwright_5638,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[2]/div/div,UNCHANGED,MAJOR_CHANGE,abstain,0.0,false
 RobulaPlus,rb_playwright_5678,2001-01-02,/html/body/div/div/div/div[1]/div/div[2]/div/div[2]/div[2]/div/div/div[1]/div[4]/div[1],LOCATOR_CHANGED,MAJOR_CHANGE,wrong,1.0,false
+RobulaPlus,bewt_mantisbt_1,2001-01-02,/html/body/table[2]/tbody/tr/td[1]/a[10],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,bewt_mantisbt_10,2001-01-02,/html/body/table[3]/tbody/tr[1]/td[1]/form/input[2],LOCATOR_CHANGED,MAJOR_CHANGE,abstain,0.0,false
+RobulaPlus,bewt_mantisbt_100,2001-01-02,/html/body/div[5]/table/tbody/tr[3]/td[7]/span[2]/a,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,bewt_mantisbt_101,2001-01-02,/html/body/div[3]/form/table/tbody/tr[2]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true
+RobulaPlus,bewt_mantisbt_102,2001-01-02,/html/body/div[3]/form/table/tbody/tr[4]/td[2]/input,LOCATOR_CHANGED,MAJOR_CHANGE,right,1.0,true

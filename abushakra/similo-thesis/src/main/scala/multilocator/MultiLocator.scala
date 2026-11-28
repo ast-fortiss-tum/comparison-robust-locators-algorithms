@@ -79,7 +79,7 @@ case class MultiLocator(withRepair: Boolean = false, withVista: Boolean = false,
 //    println(s"SELENIUM_IDE generated XPath: ${seleniumIDE.xpath}")
 
     val montoto = GeneratedLocator(
-      xpath = XPathGeneratorUtil.getMontotoXPath(firstElement, document),
+      xpath = XPathGeneratorUtil.getMontotoXPathBottomUp(firstElement, document),
       strategy = "MONTOTO",
       weight = montotoWeight
     )
@@ -246,7 +246,7 @@ case class MultiLocator(withRepair: Boolean = false, withVista: Boolean = false,
                   GeneratedLocator(getAbsolutePath(winnerJdom), "ABSOLUTE_XPATH", firePathAbsWeight),
                   GeneratedLocator(state.element.xpath.idxpath, "RELATIVE_XPATH", firePathRelWeight),
                   GeneratedLocator(XPathGeneratorUtil.getSeleniumIDEXPath(winnerJdom, domDocument), "SELENIUM_IDE", seleniumIDEWeight),
-                  GeneratedLocator(XPathGeneratorUtil.getMontotoXPath(winnerJdom, domDocument), "MONTOTO", montotoWeight),
+                  GeneratedLocator(XPathGeneratorUtil.getMontotoXPathBottomUp(winnerJdom, domDocument), "MONTOTO", montotoWeight),
                   GeneratedLocator(buildRobulaPlusXPath(domDocument, getAbsolutePath(winnerJdom), pageUrl.getOrElse("")).head, "ROBULA+", robulaplusWeight)
                 )
                 if (shouldDebug) {
@@ -364,7 +364,7 @@ case class MultiLocator(withRepair: Boolean = false, withVista: Boolean = false,
           case "ABSOLUTE_XPATH" => GeneratedLocator(winnerAbs, s, firePathAbsWeight)
           case "RELATIVE_XPATH" => GeneratedLocator(winnerEl().get.xpath.idxpath, s, firePathRelWeight)
           case "SELENIUM_IDE"   => GeneratedLocator(XPathGeneratorUtil.getSeleniumIDEXPath(winnerJdom, dom), s, seleniumIDEWeight)
-          case "MONTOTO"        => GeneratedLocator(XPathGeneratorUtil.getMontotoXPath(winnerJdom, dom), s, montotoWeight)
+          case "MONTOTO"        => GeneratedLocator(XPathGeneratorUtil.getMontotoXPathBottomUp(winnerJdom, dom), s, montotoWeight)
           case _                => GeneratedLocator(buildRobulaPlusXPath(dom, winnerAbs, pageUrl).head, s, robulaplusWeight)).toOption
         var accepted = false
         regenerated.foreach { l =>
@@ -411,7 +411,7 @@ case class MultiLocator(withRepair: Boolean = false, withVista: Boolean = false,
       GeneratedLocator(getAbsolutePath(winner), "ABSOLUTE_XPATH", firePathAbsWeight),
       GeneratedLocator(state.element.xpath.idxpath, "RELATIVE_XPATH", firePathRelWeight),
       GeneratedLocator(XPathGeneratorUtil.getSeleniumIDEXPath(winner, dom), "SELENIUM_IDE", seleniumIDEWeight),
-      GeneratedLocator(XPathGeneratorUtil.getMontotoXPath(winner, dom), "MONTOTO", montotoWeight),
+      GeneratedLocator(XPathGeneratorUtil.getMontotoXPathBottomUp(winner, dom), "MONTOTO", montotoWeight),
       GeneratedLocator(buildRobulaPlusXPath(dom, getAbsolutePath(winner), pageUrl).head, "ROBULA+", robulaplusWeight)
     )
 

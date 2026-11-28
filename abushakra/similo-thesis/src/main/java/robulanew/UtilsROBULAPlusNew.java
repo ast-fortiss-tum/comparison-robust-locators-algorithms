@@ -256,12 +256,12 @@ public class UtilsROBULAPlusNew
 		    if (prioritari == true)
 		    {
 			if (!attributiPrioritari.contains(attri[0]))
-			    break;
+			    continue;
 		    }
 		    else
 		    {
 			if (attributiPrioritari.contains(attri[0]))
-			    break;
+			    continue;
 		    }
 
 		    String attr = "[@" + attributo + "]";
@@ -306,7 +306,7 @@ public class UtilsROBULAPlusNew
 
 		for (Set<String> setAttributes : powerSetAttributes)
 		{
-		    if (!setAttributes.isEmpty() || !(setAttributes.size() <= 1))
+		    if (setAttributes.size() > 1)
 		    {
 			String attr = "[";
 
@@ -517,6 +517,8 @@ public class UtilsROBULAPlusNew
 				currentElement = currentElement.getParentElement();
 			}
 
+			createSet(elementInfoFullPath);   // attribute sets (transfAddAttributeSet), smaller sets first
+			orderSet(elementInfoFullPath);
 			return elementInfoFullPath;
 		}
 
@@ -549,8 +551,10 @@ public class UtilsROBULAPlusNew
 
 	    }
 
-	    // Set<String> attributes = new LinkedHashSet<String>(element.attributes);
-	    element.setAttributes = powerSet(attributesForPowerSet);
+	    // the power set grows as 2^n: only the first 8 attributes (in priority order) take part
+	    Set<String> limited = new LinkedHashSet<String>();
+	    for (String a : attributesForPowerSet) { if (limited.size() >= 8) break; limited.add(a); }
+	    element.setAttributes = powerSet(limited);
 	}
 
     }

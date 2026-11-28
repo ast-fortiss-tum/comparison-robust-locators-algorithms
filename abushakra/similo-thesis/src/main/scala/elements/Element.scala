@@ -232,7 +232,7 @@ object Element:
     settings.euristicSelection = false
     settings.specializeStars = true
     settings.powerSetAttributes = true
-    settings.orderedInsert = true
+    settings.orderedInsert = false   // FIFO queue as in the paper (Fig. 4)
 
     // Generate candidate XPath expressions using Robula+
     val candidateXPaths = UtilsROBULAPlusNew.robustXPathLocatorFinder(

@@ -11,7 +11,7 @@ BENCH = {  # name -> (dump dirs, weights file or None, site-id extractor)
     'AddressBook': ([f'{R}/addressbook/dump'], None),
     'Excalidraw': ([f'{R}/oracle_dumps/dump_ex_f2a'], None),
     'Slickgrid': ([f'{R}/oracle_dumps/dump_asg_f2a'], None),
-    'Wayback': ([f'{R}/wayback_first_to_all/dump_laneA', f'{R}/wayback_first_to_all/dump_laneB', f'{R}/wayback_first_to_all/dump_repair_variants'], None),
+    'Wayback': ([f'{R}/wayback_first_to_all/dump_laneA', f'{R}/wayback_first_to_all/dump_laneB', f'{R}/wayback_first_to_all/dump_repair_variants', f'{R}/wayback_first_to_all/dump_final'], None),
     'Perturbation': (['/Users/stocco/repos/tools/hybrid-work/lb/out/dump'], None),
 }
 REN = {'MultiLocator+repair': 'MultiLocator+full-repair', 'MultiLocator+VISTA+repair': 'MultiLocator+VISTA+full-repair',
