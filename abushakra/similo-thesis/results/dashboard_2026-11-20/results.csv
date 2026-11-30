@@ -1,0 +1,209 @@
+benchmark,algorithm,family,tier,pairs,right,wrong,silent,accuracy,coverage,precision,note
+Wayback,COLOR,Similarity (relocator),appendix,12266,8818,3448,0,71.9,100.0,71.9,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+Wayback,EAGL,Locator generator (learned),main,12266,6330,752,5184,51.6,57.7,89.4,
+Wayback,IDXPath,Locator generator,appendix,12266,5123,766,6377,41.8,48.0,87.0,
+Wayback,LegacyCombined,Similarity (relocator),appendix,12266,11332,934,0,92.4,100.0,92.4,
+Wayback,LegacySimilo,Similarity (relocator),main,12266,11337,929,0,92.4,100.0,92.4,
+Wayback,Montoto,Locator generator,main,12266,6608,14,5644,53.9,54.0,99.8,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+Wayback,MultiLocator,Multi-locator (voting),main,12266,8289,409,3568,67.6,70.9,95.3,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Wayback,MultiLocator+VISTA,Multi-locator (voting),main,12266,8368,411,3487,68.2,71.6,95.3,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Wayback,MultiLocator+VISTA+repair,Multi-locator (voting),main,12266,8749,560,2957,71.3,75.9,94.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Wayback,MultiLocator+repair,Multi-locator (voting),main,12266,8642,535,3089,70.5,74.8,94.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Wayback,OptimizedCombined,Similarity (relocator),appendix,12266,11454,812,0,93.4,100.0,93.4,
+Wayback,OptimizedMinimal,Similarity (relocator),appendix,12266,11483,783,0,93.6,100.0,93.6,
+Wayback,OptimizedSimilo,Similarity (relocator),main,12266,11490,776,0,93.7,100.0,93.7,
+Wayback,OptimizedVonSimilo,Similarity (relocator),appendix,12266,10381,1885,0,84.6,100.0,84.6,Recomputed after the audit: per-attribute maximum over the merged nodes
+Wayback,RobulaPlus,Locator generator,main,12266,7838,394,4034,63.9,67.1,95.2,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+Wayback,SIDEREAL,Locator generator (learned),main,12266,6647,98,5521,54.2,55.0,98.5,
+Wayback,SeleniumIDE,Locator generator,main,12266,5828,43,6395,47.5,47.9,99.3,
+Wayback,VISTA,Visual,main,12266,2730,149,9387,22.3,23.5,94.8,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+Wayback,VonSimilo,Similarity (relocator),appendix,12266,10525,1741,0,85.8,100.0,85.8,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+Wayback,absXPath,Locator generator,main,12266,1962,345,9959,16.0,18.8,85.0,
+Slickgrid,COLOR,Similarity (relocator),appendix,8276,6216,2060,0,75.1,100.0,75.1,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+Slickgrid,EAGL,Locator generator (learned),main,8276,4625,467,3184,55.9,61.5,90.8,
+Slickgrid,IDXPath,Locator generator,appendix,8276,3444,406,4426,41.6,46.5,89.5,
+Slickgrid,LegacyCombined,Similarity (relocator),appendix,8276,8181,95,0,98.9,100.0,98.9,
+Slickgrid,LegacySimilo,Similarity (relocator),main,8276,8181,95,0,98.9,100.0,98.9,
+Slickgrid,Montoto,Locator generator,main,8276,1612,0,6664,19.5,19.5,100.0,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+Slickgrid,MultiLocator,Multi-locator (voting),main,8276,6475,466,1335,78.2,83.9,93.3,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Slickgrid,MultiLocator+VISTA,Multi-locator (voting),main,8276,6552,513,1211,79.2,85.4,92.7,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Slickgrid,MultiLocator+VISTA+repair,Multi-locator (voting),main,8276,6759,543,974,81.7,88.2,92.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Slickgrid,MultiLocator+repair,Multi-locator (voting),main,8276,6712,466,1098,81.1,86.7,93.5,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Slickgrid,MultiLocator+selective-repair,Multi-locator (voting),appendix,8276,6712,466,1098,81.1,86.7,93.5,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Slickgrid,OptimizedCombined,Similarity (relocator),appendix,8276,8276,0,0,100.0,100.0,100.0,
+Slickgrid,OptimizedMinimal,Similarity (relocator),appendix,8276,8276,0,0,100.0,100.0,100.0,
+Slickgrid,OptimizedSimilo,Similarity (relocator),main,8276,8276,0,0,100.0,100.0,100.0,
+Slickgrid,OptimizedVonSimilo,Similarity (relocator),appendix,8276,8041,235,0,97.2,100.0,97.2,Recomputed after the audit: per-attribute maximum over the merged nodes
+Slickgrid,RobulaPlus,Locator generator,main,8276,5686,850,1740,68.7,79.0,87.0,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+Slickgrid,SIDEREAL,Locator generator (learned),main,8276,5358,850,2068,64.7,75.0,86.3,
+Slickgrid,SIDEREAL-uniform,Locator generator (learned),appendix,8276,5358,850,2068,64.7,75.0,86.3,
+Slickgrid,SeleniumIDE,Locator generator,main,8276,4322,189,3765,52.2,54.5,95.8,
+Slickgrid,VISTA,Visual,main,8276,1407,138,6731,17.0,18.7,91.1,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+Slickgrid,VonSimilo,Similarity (relocator),appendix,8276,8181,95,0,98.9,100.0,98.9,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+Slickgrid,absXPath,Locator generator,main,8276,3388,406,4482,40.9,45.8,89.3,
+Excalidraw,COLOR,Similarity (relocator),appendix,529,344,185,0,65.0,100.0,65.0,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+Excalidraw,EAGL,Locator generator (learned),main,529,517,2,10,97.7,98.1,99.6,
+Excalidraw,IDXPath,Locator generator,appendix,529,81,2,446,15.3,15.7,97.6,
+Excalidraw,LegacyCombined,Similarity (relocator),appendix,529,402,127,0,76.0,100.0,76.0,
+Excalidraw,LegacySimilo,Similarity (relocator),main,529,402,127,0,76.0,100.0,76.0,
+Excalidraw,Montoto,Locator generator,main,529,311,0,218,58.8,58.8,100.0,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+Excalidraw,MultiLocator,Multi-locator (voting),main,529,523,2,4,98.9,99.2,99.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Excalidraw,MultiLocator+VISTA,Multi-locator (voting),main,529,526,2,1,99.4,99.8,99.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Excalidraw,MultiLocator+VISTA+repair,Multi-locator (voting),main,529,527,2,0,99.6,100.0,99.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Excalidraw,MultiLocator+repair,Multi-locator (voting),main,529,527,2,0,99.6,100.0,99.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Excalidraw,MultiLocator+selective-repair,Multi-locator (voting),appendix,529,527,2,0,99.6,100.0,99.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Excalidraw,OptimizedCombined,Similarity (relocator),appendix,529,526,3,0,99.4,100.0,99.4,
+Excalidraw,OptimizedMinimal,Similarity (relocator),appendix,529,527,2,0,99.6,100.0,99.6,
+Excalidraw,OptimizedSimilo,Similarity (relocator),main,529,526,3,0,99.4,100.0,99.4,
+Excalidraw,OptimizedVonSimilo,Similarity (relocator),appendix,529,428,101,0,80.9,100.0,80.9,Recomputed after the audit: per-attribute maximum over the merged nodes
+Excalidraw,RobulaPlus,Locator generator,main,529,504,5,20,95.3,96.2,99.0,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+Excalidraw,SIDEREAL,Locator generator (learned),main,529,501,8,20,94.7,96.2,98.4,
+Excalidraw,SIDEREAL-uniform,Locator generator (learned),appendix,529,501,8,20,94.7,96.2,98.4,
+Excalidraw,SeleniumIDE,Locator generator,main,529,478,0,51,90.4,90.4,100.0,
+Excalidraw,VISTA,Visual,main,529,470,8,51,88.8,90.4,98.3,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+Excalidraw,VonSimilo,Similarity (relocator),appendix,529,363,166,0,68.6,100.0,68.6,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+Excalidraw,absXPath,Locator generator,main,529,145,122,262,27.4,50.5,54.3,
+AddressBook,COLOR,Similarity (relocator),appendix,1958,1926,32,0,98.4,100.0,98.4,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+AddressBook,EAGL,Locator generator (learned),main,1958,1877,12,69,95.9,96.5,99.4,
+AddressBook,LegacyCombined,Similarity (relocator),appendix,1958,1933,25,0,98.7,100.0,98.7,
+AddressBook,LegacySimilo,Similarity (relocator),main,1958,1933,25,0,98.7,100.0,98.7,
+AddressBook,Montoto,Locator generator,main,1958,1861,5,92,95.0,95.3,99.7,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+AddressBook,MultiLocator,Multi-locator (voting),main,1958,1929,19,10,98.5,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+AddressBook,MultiLocator+VISTA,Multi-locator (voting),main,1958,1930,19,9,98.6,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+AddressBook,MultiLocator+VISTA+repair,Multi-locator (voting),main,1958,1930,19,9,98.6,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+AddressBook,MultiLocator+repair,Multi-locator (voting),main,1958,1929,19,10,98.5,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+AddressBook,OptimizedCombined,Similarity (relocator),appendix,1958,1940,18,0,99.1,100.0,99.1,
+AddressBook,OptimizedMinimal,Similarity (relocator),appendix,1958,1941,17,0,99.1,100.0,99.1,
+AddressBook,OptimizedSimilo,Similarity (relocator),main,1958,1940,18,0,99.1,100.0,99.1,
+AddressBook,OptimizedVonSimilo,Similarity (relocator),appendix,1958,1938,20,0,99.0,100.0,99.0,Recomputed after the audit: per-attribute maximum over the merged nodes
+AddressBook,RobulaPlus,Locator generator,main,1958,1886,9,63,96.3,96.8,99.5,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+AddressBook,SIDEREAL,Locator generator (learned),main,1958,1894,9,55,96.7,97.2,99.5,
+AddressBook,SeleniumIDE,Locator generator,main,1958,1807,9,142,92.3,92.7,99.5,
+AddressBook,VISTA,Visual,main,1958,1323,399,236,67.6,87.9,76.8,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+AddressBook,VonSimilo,Similarity (relocator),appendix,1958,1934,24,0,98.8,100.0,98.8,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+AddressBook,absXPath,Locator generator,main,1958,1865,32,61,95.3,96.9,98.3,
+BEWT,LegacySimilo,Similarity (relocator),main,337,257,80,0,76.3,100.0,76.3,Similo always answers: wrong = pairs minus right
+BEWT,OptimizedSimilo,Similarity (relocator),main,337,267,70,0,79.2,100.0,79.2,
+BEWT,VonSimilo,Similarity (relocator),appendix,337,243,94,0,72.1,100.0,72.1,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+BEWT,OptimizedVonSimilo,Similarity (relocator),appendix,337,244,93,0,72.4,100.0,72.4,Recomputed after the audit: per-attribute maximum over the merged nodes
+BEWT,LegacyCombined,Similarity (relocator),appendix,337,247,,,73.3,,,accuracy only (no per-pair dump)
+BEWT,OptimizedCombined,Similarity (relocator),appendix,337,267,,,79.2,,,accuracy only (no per-pair dump)
+BEWT,OptimizedMinimal,Similarity (relocator),appendix,337,266,,,78.9,,,accuracy only (no per-pair dump)
+BEWT,COLOR,Similarity (relocator),appendix,337,202,135,0,59.9,100.0,59.9,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+BEWT,VISTA,Visual,main,337,19,2,316,5.6,6.2,90.5,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+BEWT,absXPath,Locator generator,main,337,32,,,9.5,,,accuracy only (no per-pair dump)
+BEWT,IDXPath,Locator generator,appendix,337,72,,,21.4,,,accuracy only (no per-pair dump)
+BEWT,Montoto,Locator generator,main,337,152,5,180,45.1,46.6,96.8,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+BEWT,SeleniumIDE,Locator generator,main,337,144,5,188,42.7,44.2,96.6,
+BEWT,RobulaPlus,Locator generator,main,337,176,13,148,52.2,56.1,93.1,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+BEWT,EAGL,Locator generator (learned),main,337,125,8,204,37.1,39.5,94.0,
+BEWT,EAGL-scaled-adobe,Locator generator (learned),appendix,337,125,,,37.1,,,accuracy only (no per-pair dump)
+BEWT,SIDEREAL,Locator generator (learned),main,337,165,9,163,49.0,51.6,94.8,
+BEWT,SIDEREAL-uniform,Locator generator (learned),appendix,337,165,,,49.0,,,accuracy only (no per-pair dump)
+BEWT,MultiLocator+VISTA,Multi-locator (voting),main,337,177,7,153,52.5,54.6,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+BEWT,MultiLocator,Multi-locator (voting),main,337,177,7,153,52.5,54.6,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+BEWT,EAGL-scaled-f0,Locator generator (learned),appendix,337,125,,,37.1,,,accuracy only (no per-pair dump)
+BEWT,EAGL-scaled-f1,Locator generator (learned),appendix,337,125,,,37.1,,,accuracy only (no per-pair dump)
+BEWT,EAGL-scaled-f2,Locator generator (learned),appendix,337,125,,,37.1,,,accuracy only (no per-pair dump)
+BEWT,EAGL-scaled-f3,Locator generator (learned),appendix,337,125,,,37.1,,,accuracy only (no per-pair dump)
+BEWT,EAGL-scaled-f4,Locator generator (learned),appendix,337,125,,,37.1,,,accuracy only (no per-pair dump)
+ReproBreak,COLOR,Similarity (relocator),appendix,350,181,169,0,51.7,100.0,51.7,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+ReproBreak,IDXPath,Locator generator,appendix,350,181,,,51.71,,,accuracy only (no per-pair dump)
+ReproBreak,LegacyCombined,Similarity (relocator),appendix,350,181,,,51.71,,,accuracy only (no per-pair dump)
+ReproBreak,LegacySimilo,Similarity (relocator),main,350,181,169,0,51.71,100.0,51.71,Similo always answers: wrong = pairs minus right
+ReproBreak,Montoto,Locator generator,main,350,106,92,152,30.3,56.6,53.5,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+ReproBreak,MultiLocator+VISTA,Multi-locator (voting),main,350,181,162,7,51.7,98.0,52.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+ReproBreak,MultiLocator,Multi-locator (voting),main,350,181,162,7,51.7,98.0,52.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+ReproBreak,OptimizedCombined,Similarity (relocator),appendix,350,180,,,51.43,,,accuracy only (no per-pair dump)
+ReproBreak,OptimizedMinimal,Similarity (relocator),appendix,350,179,,,51.14,,,accuracy only (no per-pair dump)
+ReproBreak,OptimizedSimilo,Similarity (relocator),main,350,179,171,0,51.1,100.0,51.1,
+ReproBreak,OptimizedVonSimilo,Similarity (relocator),appendix,350,192,158,0,54.9,100.0,54.9,Recomputed after the audit: per-attribute maximum over the merged nodes
+ReproBreak,RobulaPlus,Locator generator,main,350,143,113,94,40.9,73.1,55.9,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+ReproBreak,SIDEREAL,Locator generator (learned),main,350,109,94,147,31.1,58.0,53.7,
+ReproBreak,SIDEREAL-uniform,Locator generator (learned),appendix,350,109,,,31.14,,,accuracy only (no per-pair dump)
+ReproBreak,SeleniumIDE,Locator generator,main,350,54,38,258,15.4,26.3,58.7,
+ReproBreak,VISTA,Visual,main,350,81,124,145,23.1,58.6,39.5,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+ReproBreak,VonSimilo,Similarity (relocator),appendix,350,193,157,0,55.1,100.0,55.1,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+ReproBreak,absXPath,Locator generator,main,350,182,,,52.0,,,accuracy only (no per-pair dump)
+ReproBreak,EAGL-scaled-f0,Locator generator (learned),appendix,350,96,,,27.43,,,accuracy only (no per-pair dump)
+ReproBreak,EAGL-scaled-f1,Locator generator (learned),appendix,350,85,,,24.29,,,accuracy only (no per-pair dump)
+ReproBreak,EAGL-scaled-f2,Locator generator (learned),appendix,350,93,,,26.57,,,accuracy only (no per-pair dump)
+ReproBreak,EAGL-scaled-f3,Locator generator (learned),appendix,350,89,,,25.43,,,accuracy only (no per-pair dump)
+ReproBreak,EAGL-scaled-f4,Locator generator (learned),appendix,350,89,,,25.43,,,accuracy only (no per-pair dump)
+ReproBreak,EAGL,Locator generator (learned),main,350,180,158,12,51.4,96.6,53.3,
+BEWT,MultiLocator+VISTA+repair,Multi-locator (voting),main,337,177,7,153,52.5,54.6,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+ReproBreak,MultiLocator+VISTA+repair,Multi-locator (voting),main,350,181,162,7,51.7,98.0,52.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+BEWT,MultiLocator+repair,Multi-locator (voting),main,337,177,7,153,52.5,54.6,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+ReproBreak,MultiLocator+repair,Multi-locator (voting),main,350,181,162,7,51.7,98.0,52.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Dolibarr,absXPath,Locator generator,main,4916,1811,128,2977,36.8,39.4,93.4,
+Dolibarr,SeleniumIDE,Locator generator,main,4916,3434,96,1386,69.9,71.8,97.3,
+Dolibarr,RobulaPlus,Locator generator,main,4916,4129,324,463,84.0,90.6,92.7,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+Dolibarr,Montoto,Locator generator,main,4916,3936,144,836,80.1,83.0,96.5,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+Dolibarr,SIDEREAL,Locator generator (learned),main,4916,3396,80,1440,69.1,70.7,97.7,
+Dolibarr,EAGL,Locator generator (learned),main,4916,3918,223,775,79.7,84.2,94.6,
+Dolibarr,LegacySimilo,Similarity (relocator),main,4916,4502,414,0,91.6,100.0,91.6,
+Dolibarr,OptimizedSimilo,Similarity (relocator),main,4916,4601,315,0,93.6,100.0,93.6,
+Dolibarr,MultiLocator,Multi-locator (voting),main,4916,4262,225,429,86.7,91.3,95.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Dolibarr,MultiLocator+VISTA,Multi-locator (voting),main,4916,4278,226,412,87.0,91.6,95.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Dolibarr,MultiLocator+repair,Multi-locator (voting),main,4916,4262,225,429,86.7,91.3,95.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Dolibarr,MultiLocator+selective-repair,Multi-locator (voting),appendix,4916,4262,225,429,86.7,91.3,95.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Dolibarr,MultiLocator+VISTA+repair,Multi-locator (voting),main,4916,4278,226,412,87.0,91.6,95.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Dolibarr,VISTA,Visual,main,4916,1367,139,3410,27.8,30.6,90.8,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+Dolibarr,IDXPath,Locator generator,appendix,4916,2154,104,2658,43.8,45.9,95.4,
+Dolibarr,SIDEREAL-uniform,Locator generator (learned),appendix,4916,3396,80,1440,69.1,70.7,97.7,
+Dolibarr,OptimizedMinimal,Similarity (relocator),appendix,4916,4595,321,0,93.5,100.0,93.5,
+Dolibarr,VonSimilo,Similarity (relocator),appendix,4916,4320,596,0,87.9,100.0,87.9,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+Dolibarr,OptimizedVonSimilo,Similarity (relocator),appendix,4916,4271,645,0,86.9,100.0,86.9,Recomputed after the audit: per-attribute maximum over the merged nodes
+Dolibarr,LegacyCombined,Similarity (relocator),appendix,4916,4502,414,0,91.6,100.0,91.6,
+Dolibarr,OptimizedCombined,Similarity (relocator),appendix,4916,4601,315,0,93.6,100.0,93.6,
+Dolibarr,COLOR,Similarity (relocator),appendix,4916,4162,754,0,84.7,100.0,84.7,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+PHP-Fusion,absXPath,Locator generator,main,1916,522,10,1384,27.2,27.8,98.1,
+PHP-Fusion,SeleniumIDE,Locator generator,main,1916,1403,29,484,73.2,74.7,98.0,
+PHP-Fusion,RobulaPlus,Locator generator,main,1916,1683,49,184,87.8,90.4,97.2,"Recomputed after the 2026-11-27 audit: attribute-set step enabled (first 8 attributes), FIFO queue, absolute-XPath fallback, attribute loop fixed"
+PHP-Fusion,Montoto,Locator generator,main,1916,1522,0,394,79.4,79.4,100.0,"Bottom-up algorithm of Montoto et al. 2011 (Fig. 4), session-id removal omitted; MultiLocator still uses the earlier single-step generator (replaced 2026-11-27)"
+PHP-Fusion,SIDEREAL,Locator generator (learned),main,1916,1473,9,434,76.9,77.3,99.4,
+PHP-Fusion,EAGL,Locator generator (learned),main,1916,1516,11,389,79.1,79.7,99.3,
+PHP-Fusion,LegacySimilo,Similarity (relocator),main,1916,1775,141,0,92.6,100.0,92.6,
+PHP-Fusion,OptimizedSimilo,Similarity (relocator),main,1916,1813,103,0,94.6,100.0,94.6,
+PHP-Fusion,MultiLocator,Multi-locator (voting),main,1916,1701,34,181,88.8,90.6,98.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+PHP-Fusion,VISTA,Visual,main,1916,569,150,1197,29.7,37.5,79.1,"Recomputed after the audit: paper-style matching (0.99 correlation threshold, non-maxima suppression, centre of the match, silent when no match); the SIFT presence gate is not applied"
+PHP-Fusion,MultiLocator+VISTA,Multi-locator (voting),main,1916,1702,40,174,88.8,90.9,97.7,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+PHP-Fusion,IDXPath,Locator generator,appendix,1916,533,10,1373,27.8,28.3,98.2,
+PHP-Fusion,SIDEREAL-uniform,Locator generator (learned),appendix,1916,1473,9,434,76.9,77.3,99.4,
+PHP-Fusion,OptimizedMinimal,Similarity (relocator),appendix,1916,1813,103,0,94.6,100.0,94.6,
+PHP-Fusion,VonSimilo,Similarity (relocator),appendix,1916,1771,145,0,92.4,100.0,92.4,Recomputed after the audit: per-attribute maximum over the merged nodes (VON Similo paper)
+PHP-Fusion,OptimizedVonSimilo,Similarity (relocator),appendix,1916,1803,113,0,94.1,100.0,94.1,Recomputed after the audit: per-attribute maximum over the merged nodes
+PHP-Fusion,LegacyCombined,Similarity (relocator),appendix,1916,1775,141,0,92.6,100.0,92.6,
+PHP-Fusion,OptimizedCombined,Similarity (relocator),appendix,1916,1813,103,0,94.6,100.0,94.6,
+PHP-Fusion,COLOR,Similarity (relocator),appendix,1916,1725,191,0,90.0,100.0,90.0,Kirinuki et al. 2019: weighted average over the properties both elements have (the earlier row used the same attributes inside Similo scoring; replaced 2026-11-27)
+PHP-Fusion,MultiLocator+repair,Multi-locator (voting),main,1916,1701,34,181,88.8,90.6,98.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+PHP-Fusion,MultiLocator+selective-repair,Multi-locator (voting),appendix,1916,1701,34,181,88.8,90.6,98.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+PHP-Fusion,MultiLocator+VISTA+repair,Multi-locator (voting),main,1916,1702,40,174,88.8,90.9,97.7,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+PHP-Fusion,MultiLocator+full-repair,Multi-locator (voting),appendix,1916,1705,34,177,89.0,90.8,98.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+PHP-Fusion,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,1916,1706,38,172,89.0,91.0,97.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+PHP-Fusion,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,1916,1702,40,174,88.8,90.9,97.7,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Dolibarr,MultiLocator+full-repair,Multi-locator (voting),appendix,4916,4268,231,417,86.8,91.5,94.9,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Dolibarr,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,4916,4283,231,402,87.1,91.8,94.9,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Dolibarr,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,4916,4278,226,412,87.0,91.6,95.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+AddressBook,MultiLocator+full-repair,Multi-locator (voting),appendix,1958,1929,19,10,98.5,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+AddressBook,MultiLocator+selective-repair,Multi-locator (voting),appendix,1958,1929,19,10,98.5,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+AddressBook,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,1958,1930,19,9,98.6,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+AddressBook,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,1958,1930,19,9,98.6,99.5,99.0,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Excalidraw,MultiLocator+full-repair,Multi-locator (voting),appendix,529,520,9,0,98.3,100.0,98.3,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Excalidraw,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,529,520,9,0,98.3,100.0,98.3,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Excalidraw,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,529,527,2,0,99.6,100.0,99.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Slickgrid,MultiLocator+full-repair,Multi-locator (voting),appendix,8276,6785,466,1025,82.0,87.6,93.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Slickgrid,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,8276,6862,512,902,82.9,89.1,93.1,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Slickgrid,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,8276,6759,543,974,81.7,88.2,92.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+BEWT,MultiLocator+full-repair,Multi-locator (voting),appendix,337,178,7,152,52.8,54.9,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+ReproBreak,MultiLocator+full-repair,Multi-locator (voting),appendix,350,181,163,6,51.7,98.3,52.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+BEWT,MultiLocator+selective-repair,Multi-locator (voting),appendix,337,177,7,153,52.5,54.6,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+ReproBreak,MultiLocator+selective-repair,Multi-locator (voting),appendix,350,181,162,7,51.7,98.0,52.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+BEWT,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,337,178,7,152,52.8,54.9,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+ReproBreak,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,350,181,163,6,51.7,98.3,52.6,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+BEWT,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,337,177,7,153,52.5,54.6,96.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+ReproBreak,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,350,181,162,7,51.7,98.0,52.8,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Wayback,MultiLocator+full-repair,Multi-locator (voting),appendix,12266,8275,772,3219,67.5,73.8,91.5,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Wayback,MultiLocator+selective-repair,Multi-locator (voting),appendix,12266,8665,535,3066,70.6,75.0,94.2,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+"
+Wayback,MultiLocator+VISTA+full-repair,Multi-locator (voting),appendix,12266,8408,725,3133,68.5,74.5,92.1,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
+Wayback,MultiLocator+VISTA+selective-repair,Multi-locator (voting),appendix,12266,8767,551,2948,71.5,76.0,94.1,"Recomputed after the audit: bottom-up Montoto locator, corrected Robula+; VISTA with the paper-style matching"
